@@ -120,3 +120,14 @@ See `models/metrics.json` for the full numbers.
   - Values beyond the notebook's outlier caps all count the same. For example, every birth weight below about 2.5 kg gives the same result.
 - `v437`, `v438` and `v445` (mother's weight, height and BMI) have a single value in the clean dataset, so they have no effect on the model. The UI hides them.
 - This is a screening aid, not a diagnosis.
+
+List of Participants
+===========================================================
+----------------------------------|---------------------------------|---------------------|-------------------------------------
+Names                             |Email                            |Github               |Position
+----------------------------------|---------------------------------|---------------------|-------------------------------------
+1. Pcifique HAKIZIMANA            |hakizimanapacifique2@gmail.com   |paccy123456789       |ACE-IoT Msc Student
+2. Pierre Clement CYEMEZO         |cyepi.tutor@gmail.com            |LiLeCM2017           |ACEIoT PhD Student
+3. Jean Claude KWIZERA            |kwizejco41@gmail.com             |kwizerajeanclaude    |ACEIoT Msc Student
+4. Fabrice ITANGISHAKA            |itangifab@gmail.com              |                     |Health Science by professional
+5. Gladys Daniella ITETO          |igladysdaniella@gmail.com        |Gladys-Daniella      |BSc in Applied Mathematics Student
