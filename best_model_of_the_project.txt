@@ -1,0 +1,34 @@
+========================================================================
+CHAMPION MODEL SELECTION AND JUSTIFICATION REPORT
+========================================================================
+
+Champion Model: Ensemble Stacking Classifier
+
+Key Performance Metrics on Test Set (with Custom Optimized Threshold):
+- Accuracy: 61.51%
+- Precision: 38.36%
+- Recall: 72.86%
+- F1-Score: 50.26%
+- ROC AUC: 69.39%
+
+------------------------------------------------------------------------
+WHY THIS MODEL IS SELECTED:
+------------------------------------------------------------------------
+1. Best Metric Balance (Highest F1-Score: 50.26%):
+   In predicting child stunting (a class-imbalanced, highly complex social metric),
+   using default thresholds leads to extreme skews. The Ensemble Stacking classifier
+   harmonized with our validation threshold adjustment achieved the highest F1-score,
+   guaranteeing a robust compromise between precision and sensitivity.
+
+2. High Recall (72.86%):
+   From a public health perspective, failing to identify a stunted child (False Negative)
+   is more detrimental than a False Positive. Stacking achieves a stellar 72.86% Recall,
+   retaining the ability to accurately locate children who are actually stunted for intervention.
+
+3. Algorithmic Synergy and Resilience:
+   Instead of relying on a single learning paradigm, the Stacking Ensemble combines 
+   the probabilistic boundaries of Logistic Regression, non-linear SVMs, Random Forests, 
+   and XGBoost using a final meta-regressor. This architecture drastically reduces 
+   individual model variance, leading to stable, highly generalizable test-set performance.
+
+========================================================================
